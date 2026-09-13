@@ -55,10 +55,10 @@ public:
 	~Span();
 
 	void addNumber(int);
+	int longestSpan();
+	int shortestSpan();
 	// add range of iterators in one call
 	// it doesn't support InputIterators because std::distance consumes them for the pre-insertion check
-	int shortestSpan();
-	int longestSpan();
 	template<typename InputIt>
 	void addRange(InputIt begin, InputIt end) {
 		unsigned int elements = std::distance(begin, end);

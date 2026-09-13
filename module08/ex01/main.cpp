@@ -19,7 +19,7 @@ int main()
         std::cout << "longest:  " << sp.longestSpan()  << " (expect 14)" << std::endl;
     }
 
-    std::cout << "\n--- Test 2: add to full Span ---" << std::endl;
+    std::cout << std::endl << "--- Test 2: add to full Span ---" << std::endl;
     {
         Span sp(2);
         sp.addNumber(1);
@@ -32,7 +32,7 @@ int main()
         }
     }
 
-    std::cout << "\n--- Test 3: not enough numbers ---" << std::endl;
+    std::cout << std::endl << "--- Test 3: not enough numbers ---" << std::endl;
     {
         Span sp0(10);
         try {
@@ -52,7 +52,7 @@ int main()
         }
     }
 
-    std::cout << "\n--- Test 4: large N performance ---" << std::endl;
+    std::cout << std::endl << "--- Test 4: large N performance ---" << std::endl;
     {
         Span sp(10000);
         for (int i = 0; i < 10000; ++i) {
@@ -62,7 +62,7 @@ int main()
         std::cout << "longest:  " << sp.longestSpan()  << " (expect 9999)" << std::endl;
     }
 
-    std::cout << "\n--- Test 5: duplicates (zero span) ---" << std::endl;
+    std::cout << std::endl << "--- Test 5: duplicates (zero span) ---" << std::endl;
     {
         Span sp(3);
         sp.addNumber(5);
@@ -71,7 +71,7 @@ int main()
         std::cout << "shortest: " << sp.shortestSpan() << " (expect 0)" << std::endl;
     }
 
-    std::cout << "\n--- Test 6: negative numbers ---" << std::endl;
+    std::cout << std::endl << "--- Test 6: negative numbers ---" << std::endl;
     {
         Span sp(3);
         sp.addNumber(-10);
@@ -80,7 +80,7 @@ int main()
         std::cout << "longest: " << sp.longestSpan() << " (expect 20)" << std::endl;
     }
 
-    std::cout << "\n--- Test 7: iterator range add (bonus) ---" << std::endl;
+    std::cout << std::endl << "--- Test 7: iterator range add (bonus) ---" << std::endl;
     {
         Span sp(5);
         std::vector<int> v;
@@ -96,7 +96,7 @@ int main()
         // std::cout << "range longest:  " << sp.longestSpan()  << " (expect 100)" << std::endl;
     }
 
-    std::cout << "\n--- Test 8: random order ---" << std::endl;
+    std::cout << std::endl << "--- Test 8: random order ---" << std::endl;
     {
         Span sp(5);
         sp.addNumber(42);
@@ -104,7 +104,7 @@ int main()
         sp.addNumber(17);
         sp.addNumber(100);
         sp.addNumber(3);
-        std::cout << "shortest: " << sp.shortestSpan() << " (expect 8? think about it)" << std::endl;
+        std::cout << "shortest: " << sp.shortestSpan() << " (expect 8)" << std::endl;
         std::cout << "longest:  " << sp.longestSpan()  << " (expect 105)" << std::endl;
     }
 
@@ -134,7 +134,7 @@ int main()
         std::cout << "B: " << sp2.shortestSpan() << " (expect 0)" << std::endl;
     }
 
-    std::cout << std::endl << "--- Test 10: extreme adjacent values ---" << std::endl;
+    std::cout << std::endl << "--- Test 12: extreme adjacent values ---" << std::endl;
     {
         Span sp3(2);
         sp3.addNumber(-1);
@@ -142,7 +142,7 @@ int main()
         std::cout << "C: " << sp3.shortestSpan() << " (expect overflow)" << std::endl;
     }
 
-    std::cout << std::endl << "--- Test 10: INT_MIN involved ---" << std::endl;
+    std::cout << std::endl << "--- Test 13: INT_MIN involved ---" << std::endl;
     {
         Span sp4(2);
         sp4.addNumber(-2147483648); // INT_MIN
@@ -151,7 +151,7 @@ int main()
     }
 
     // tests for addRange
-    std::cout << "--- Test 1: basic range from vector ---" << std::endl;
+    std::cout << std::endl << "--- Test 1: basic range from vector ---" << std::endl;
     {
         Span sp(5);
         std::vector<int> v;
@@ -166,7 +166,7 @@ int main()
         std::cout << "longest:  " << sp.longestSpan()  << " (expect 40)" << std::endl;
     }
 
-    std::cout << "\n--- Test 2: range exceeds capacity ---" << std::endl;
+    std::cout << std::endl << "--- Test 2: range exceeds capacity ---" << std::endl;
     {
         Span sp(3);
         std::vector<int> v;
@@ -189,7 +189,7 @@ int main()
         }
     }
 
-    std::cout << "\n--- Test 3: range from list (different iterator type) ---" << std::endl;
+    std::cout << std::endl << "--- Test 3: range from list (different iterator type) ---" << std::endl;
     {
         Span sp(3);
         std::list<int> lst;
@@ -201,7 +201,7 @@ int main()
         std::cout << "longest: " << sp.longestSpan() << " (expect 75)" << std::endl;
     }
 
-    std::cout << "\n--- Test 4: partial fill then range ---" << std::endl;
+    std::cout << std::endl << "--- Test 4: partial fill then range ---" << std::endl;
     {
         Span sp(5);
         sp.addNumber(1);
@@ -217,7 +217,7 @@ int main()
         std::cout << "shortest: " << sp.shortestSpan() << " (expect 1)" << std::endl;
     }
 
-    std::cout << "\n--- Test 5: empty range ---" << std::endl;
+    std::cout << std::endl << "--- Test 5: empty range ---" << std::endl;
     {
         Span sp(3);
         std::vector<int> v;  // empty
@@ -230,7 +230,7 @@ int main()
         }
     }
 
-    std::cout << "\n--- Test 6: InputIterator trap (optional) ---" << std::endl;
+    std::cout << std::endl << "--- Test 6: InputIterator trap (optional) ---" << std::endl;
     {
         Span sp(3);
         std::stringstream ss("1 2 3");

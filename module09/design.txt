@@ -1,0 +1,3 @@
+ex00 needs to use an hash map for the db = STL map
+ex01 needs to use a stack for rpn = STL stack
+ex02 needs two containers to implement ford-johnson = naturally STL vector and list

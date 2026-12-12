@@ -1,0 +1,11 @@
+DESIGN KEY POINTS:
+6–7 (map discipline) → 1–5 (conversion policy) → 8–10 (framing)
+
+6: operator[] in a read path. AVOID: pollutes the map.
+7: Duplicate DB dates. map::insert silently keeps the first one.
+
+1: 
+
+8: CRLF endings. Trim twice if needed, seems useless but saves the day on Windows-edited .csv
+9: The final unterminated line. Last record processed or dropped? Try
+10: getline failure ambiguity. getline returns false on EOF and on error (and leaves partial content in the string).
